@@ -1,0 +1,11 @@
+numpy==2.0.2
+pandas==2.2.2
+datasets==3.1.0
+huggingface_hub==0.35.3
+transformers
+evaluate
+accelerate
+peft
+bitsandbytes
+sentencepiece
+rouge_score
